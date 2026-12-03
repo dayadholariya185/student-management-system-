@@ -1,0 +1,12 @@
+{% extends 'students/base.html' %}
+{% block content %}
+<div class="card p-4 mx-auto text-center" style="max-width: 500px;">
+    <h4>Delete <b>{{ student.name }}</b>?</h4>
+    <p>This action cannot be undone.</p>
+    <form method="post">
+        {% csrf_token %}
+        <button class="btn btn-danger">Yes, Delete</button>
+        <a href="{% url 'student_list' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+{% endblock %}
