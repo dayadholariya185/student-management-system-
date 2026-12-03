@@ -1,5 +1,15 @@
+<<<<<<< HEAD
 venv/
 __pycache__/
 *.pyc
 db.sqlite3
 .env
+=======
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.env
+>>>>>>> e27065746032ee36e14c2bd43e1e2dddf51c8516
